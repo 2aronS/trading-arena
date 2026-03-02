@@ -137,3 +137,7 @@ export default function Analysis() {
         </div>
     )
 }
+
+export function helper_rprd<T>(x: T): T {
+  return x;
+}
