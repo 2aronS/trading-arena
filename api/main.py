@@ -2046,12 +2046,12 @@ async def _run_job_inner(
                         msg = messages[-1]
                         content = _extract_message_text(getattr(msg, "content", ""))
                         agent_name = getattr(msg, "name", None)
-                        msg_type = getattr(msg, "type", "unknown")  # human/system/ai/tool
+                        msg_type = getattr(msg, "type", "unknown")  # human/system_v2/ai/tool
 
                         if content:
                             if agent_name:
                                 _log(f"[Agent Message] {agent_name}: {content[:200]}...")
-                            elif msg_type in ("human", "system"):
+                            elif msg_type in ("human", "system_v2"):
                                 # Graph 入口的初始 prompt，不是 agent 产出，跳过
                                 pass
                             else:
