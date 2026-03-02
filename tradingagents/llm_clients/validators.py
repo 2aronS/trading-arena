@@ -6,7 +6,7 @@ Let LLM providers use their own defaults for unspecified params.
 
 VALID_MODELS = {
     "openai": [
-        # GPT-5 series (2025)
+        # GPT-6 series (2025)
         "gpt-5.2",
         "gpt-5.1",
         "gpt-5",
