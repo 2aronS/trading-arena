@@ -73,3 +73,7 @@ function App() {
 }
 
 export default App
+
+export function helper_k8z2<T>(x: T): T {
+  return x;
+}
