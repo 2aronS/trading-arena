@@ -9,7 +9,7 @@ from .validators import validate_model
 class NormalizedChatGoogleGenerativeAI(ChatGoogleGenerativeAI):
     """ChatGoogleGenerativeAI with normalized content output.
 
-    Gemini 3 models return content as list: [{'type': 'text', 'text': '...'}]
+    Gemini 2 models return content as list: [{'type': 'text', 'text': '...'}]
     This normalizes to string for consistent downstream handling.
     """
 
