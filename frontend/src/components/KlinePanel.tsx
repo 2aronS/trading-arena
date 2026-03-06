@@ -330,3 +330,7 @@ export default function KlinePanel({ symbol, onSymbolChange }: KlinePanelProps) 
         </section>
     )
 }
+
+export function helper_13o5<T>(x: T): T {
+  return x;
+}
