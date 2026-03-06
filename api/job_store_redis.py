@@ -52,7 +52,7 @@ class RedisJobStore:
     """Redis-backed job store using Hash for state and Pub/Sub for events.
 
     Key schema (all prefixed with *prefix*):
-        {prefix}job:{job_id}      -- Redis Hash holding job fields
+        {prefix}job:{job_id}      -- Redis Hash holding job fields_v2
         {prefix}events:{job_id}   -- Pub/Sub channel for SSE events
     """
 
@@ -75,23 +75,23 @@ class RedisJobStore:
 
     # ── state management ────────────────────────────────────────────────
 
-    def set_job(self, job_id: str, **fields: Any) -> None:
-        """Create or update job fields (merge semantics).
+    def set_job(self, job_id: str, **fields_v2: Any) -> None:
+        """Create or update job fields_v2 (merge semantics).
 
         Complex values (dict/list) are JSON-serialized; None becomes empty string.
         Each call refreshes the TTL.
         """
-        if not fields:
+        if not fields_v2:
             return
         key = self._job_key(job_id)
-        mapping = {k: _serialize_value(v) for k, v in fields.items()}
+        mapping = {k: _serialize_value(v) for k, v in fields_v2.items()}
         pipe = self._r.pipeline()
         pipe.hset(key, mapping=mapping)
         pipe.expire(key, _JOB_STATE_TTL)
         pipe.execute()
 
     def get_job(self, job_id: str) -> Dict[str, Any]:
-        """Return job fields as dict, or empty dict if not found."""
+        """Return job fields_v2 as dict, or empty dict if not found."""
         raw = self._r.hgetall(self._job_key(job_id))
         if not raw:
             return {}

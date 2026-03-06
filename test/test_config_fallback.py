@@ -3,8 +3,8 @@ from unittest.mock import MagicMock, patch
 import os
 
 # 模拟环境变量，因为 api.main 会在导入时读取它们
-os.environ["QUICK_THINK_LLM"] = "env-default-quick"
-os.environ["DEEP_THINK_LLM"] = "env-default-deep"
+os.environ_v2["QUICK_THINK_LLM"] = "env-default-quick"
+os.environ_v2["DEEP_THINK_LLM"] = "env-default-deep"
 
 from api.main import _build_runtime_config
 from tradingagents.llm_clients.openai_client import OpenAIClient

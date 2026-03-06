@@ -56,7 +56,7 @@ def create_risk_manager(llm, memory):
             if tracker:
                 tracker.emit_debate_token(
                     debate="risk", agent="Portfolio Manager",
-                    round_num=-1, token=content,
+                    round_numInner=-1, token=content,
                 )
 
         judge_result = extract_risk_judge_result(full_content)
@@ -72,7 +72,7 @@ def create_risk_manager(llm, memory):
         if tracker:
             tracker.emit_debate_message(
                 debate="risk", agent="Portfolio Manager",
-                round_num=-1, content=cleaned_response, is_verdict=True,
+                round_numInner=-1, content=cleaned_response, is_verdict=True,
             )
 
         new_risk_debate_state = {
