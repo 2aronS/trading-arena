@@ -11,3 +11,4 @@ interface ImportMeta {
 declare const __APP_BUILD_COMMIT__: string
 declare const __APP_BUILD_DATE__: string
 declare const __APP_BUILD_VERSION__: string
+// chore: note

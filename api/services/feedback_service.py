@@ -55,3 +55,4 @@ def unread_count(db: Session, user_id: str) -> int:
         FeedbackDB.admin_reply.isnot(None),
         FeedbackDB.is_read.is_(False),
     ).count()
+# chore: small
