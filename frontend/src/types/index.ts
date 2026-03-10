@@ -1,3 +1,4 @@
+// nit
 // Agent Types
 export type AgentStatus = 'pending' | 'in_progress' | 'completed' | 'error' | 'skipped'
 
