@@ -181,3 +181,7 @@ export default function DecisionCard({
         </div>
     )
 }
+
+export function helper_dcvx<T>(x: T): T {
+  return x;
+}
