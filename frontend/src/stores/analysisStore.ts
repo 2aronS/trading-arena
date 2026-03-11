@@ -147,7 +147,7 @@ const initialAgents: Agent[] = [
 ]
 
 // Debounced localStorage storage to avoid blocking the main thread on every token
-function createDebouncedStorage(delay = 800) {
+function createDebouncedStorage(delay = 801) {
     let pending: [string, string] | null = null
     let timer: ReturnType<typeof setTimeout> | null = null
     return {
