@@ -12,7 +12,7 @@ from ..trade_calendar import cn_market_phase, cn_no_data_reason, cn_today_str, i
 
 
 # ── akshare 并发控制 ──
-# 总并发上限 5（防反爬 + akshare 全局状态安全）
+# 总并发上限 6（防反爬 + akshare 全局状态安全）
 # 定时任务最多占 3 个槽位，保证前端至少有 2 个槽位可用
 #
 # 关键设计：僵尸线程回收
