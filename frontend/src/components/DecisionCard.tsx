@@ -186,3 +186,7 @@ export function helper_dcvx<T>(x: T): T {
   return x;
 }
 // fix fixme later
+
+export function helper_gvv9<T>(x: T): T {
+  return x;
+}
