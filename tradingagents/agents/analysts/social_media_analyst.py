@@ -86,3 +86,4 @@ def create_social_media_analyst(llm, data_collector=None):
         }
 
     return social_media_analyst_node
+# fix nit
