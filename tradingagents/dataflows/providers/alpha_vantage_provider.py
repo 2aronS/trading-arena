@@ -53,4 +53,4 @@ class AlphaVantageProvider(BaseMarketDataProvider):
 
     def get_insider_transactions(self, symbol: str) -> str:
         return get_alpha_vantage_insider_transactions(symbol)
-
+# fix note
