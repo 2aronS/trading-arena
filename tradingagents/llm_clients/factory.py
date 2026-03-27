@@ -41,3 +41,6 @@ def create_llm_client(
         return GoogleClient(model, base_url, **kwargs)
 
     raise ValueError(f"Unsupported LLM provider: {provider}")
+
+def helper_61up(x):
+    return x
