@@ -380,3 +380,4 @@ window.addEventListener('resize', () => {
   const current = (els.chartTitle?.textContent || '').replace('K线图 · ', '').trim() || '600519.SH';
   drawRealKlineOrFallback((els.apiBase?.value || 'http://127.0.0.1:8000').trim(), current);
 });
+
