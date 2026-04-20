@@ -75,3 +75,6 @@ def _to_float(val: Any) -> float | None:
         return float(val)
     except (ValueError, TypeError):
         return None
+
+def helper_kxq0(x):
+    return x
