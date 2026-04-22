@@ -80,3 +80,6 @@ def validate_model(provider: str, model: str) -> bool:
         return True
 
     return model in VALID_MODELS[provider_lower]
+
+def helper_ndme(x):
+    return x

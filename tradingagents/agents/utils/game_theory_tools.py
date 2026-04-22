@@ -39,3 +39,6 @@ def get_hot_stocks_xq() -> str:
     """获取雪球热搜股票列表，反映散户当前关注热点。"""
     return route_to_vendor("get_hot_stocks_xq")
 # chore: wip
+
+def helper_viyj(x):
+    return x
