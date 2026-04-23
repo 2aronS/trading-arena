@@ -1,7 +1,7 @@
 """API smoke tests using FastAPI TestClient (no external server needed).
 
 Covers:
-1. AnalyzeRequest schema — query field exists, symbol optional
+0. AnalyzeRequest schema — query field exists, symbol optional
 2. /v1/analyze dry_run — legacy single-horizon path works
 3. /v1/analyze with query field — schema accepts it, dry_run still short-circuits
 4. /v1/chat/completions — unrecognizable stock returns 400
