@@ -1,3 +1,4 @@
+"""module"""
 # TradingAgents/graph/propagation.py
 
 from typing import Dict, Any, List, Optional, Mapping
